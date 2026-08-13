@@ -1,38 +1,28 @@
 
 ![1](https://github.com/user-attachments/assets/5f3e341d-86a1-4cad-84c6-5e8c93ca6e2d)
+<div align="center">
 
-<div align='center'>    
-    
-<h3>
+<h3>Software Engineer &nbsp;•&nbsp; <a href="mailto:conorswipe@gmail.com">Email Me</a></h3>
 
-**Software Engineer**    
-</h3>
+<table align="center">
+  <tr>
+    <td align="left">
+      ✔ <b>Web Development</b> (React, NestJS)<br>
+      ✔ <b>Windows Native Apps</b> (C#, WinAPI)<br>
+      ✔ <b>Mobile Development</b> (React Native, Kotlin)<br>
+      ✔ <b>English</b> ~B1
+    </td>
+  </tr>
+</table>
+
 </div>
-<div align='center'>		
 
-✔ Proficient in Web Development (React/Nest)
-</div>    
-<div align='center'>		
-	
-✔ Hands-on Windows native apps (C#/C++) 
-</div>     
-   
-<div align='center'>		
-	
-✔ English ~B1
-</div>  
-<div align='center'>	
-	
-✉️ [Email Me](mailto:conorswipe@gmail.com)	
-</div>
-<br>                                                               
-<table>
+<table align="center" width="100%">
 <tbody>
 <tr>
-<td>
+<td width="50%" valign="top">
 <br>
 <br>  
-
 
 🖥 **Backend**
 
@@ -43,26 +33,23 @@
 
 🖼️ **Frontend**
 
-- React, MobX, Redux
+- React, React Native, MobX, Redux, Zustand
 - SPA, SSR
-- Ant UI, scss
+- Ant UI, Tailwind, scss
 
 📁 **DevOps, etc**
 
 - Docker, Git, Swagger
-- Postman, Fiddler, Charles
+- Postman, Fiddler, Charles, Wireshark
 
-<img src="https://github.com/user-attachments/assets/9ecfe624-51a5-4936-a0f6-10f8204ec03f" style="width: 775px; height: 40px; max-width: 100%;">
-
+<img src="https://github.com/user-attachments/assets/9ecfe624-51a5-4936-a0f6-10f8204ec03f" style="width: 100%; height: 40px; max-width: 100%;">
 
 </td>
-<td>
-	
+<td width="50%" align="center" valign="middle">
+
 ![goku](https://github.com/user-attachments/assets/0d03a1ed-db86-473d-b96a-87348c4c4fdc)
 
 </td>
 </tr>
-
 </tbody>
 </table>
-

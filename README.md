@@ -24,13 +24,6 @@
 <br>
 <br>  
 
-🖥 **Backend**
-
-- NodeJS, TypeScript, JavaScript
-- Express/Nest
-- Postgres, pocketbase
-- RabbitMQ, ElasticSearch
-
 🖼️ **Frontend**
 
 - React, Next.js (App Router, SSR, Cache Components)
@@ -40,12 +33,21 @@
 📱 **Mobile**
 
 - React Native, native modules in Kotlin (Android)
-- State: MobX, Redux, Zustand
 
-📁 **DevOps, etc**
+🖥 **Backend**
 
-- Docker, Git, Swagger
-- Postman, Fiddler, Charles, Wireshark
+- Node.js, TypeScript, NestJS, Express
+- DB: PostgreSQL, MySQL, Redis, PocketBase
+- Queues: BullMQ, RabbitMQ
+- Search: Elasticsearch
+
+📁 **DevOps, tools**
+
+- Linux, Docker, Docker Compose, Git
+- CI/CD: GitLab CI, zero-downtime deploys with rollback
+- Servers: Supervisor, Apache, Cloudflare
+- API: Swagger, Postman
+- Traffic debugging: Fiddler, Charles, Wireshark
 
 <img src="https://github.com/user-attachments/assets/9ecfe624-51a5-4936-a0f6-10f8204ec03f" style="width: 100%; height: 40px; max-width: 100%;">
 

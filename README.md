@@ -10,7 +10,7 @@
       ✔ <b>Web Development</b> (React, NestJS)<br>
       ✔ <b>Windows Native Apps</b> (C#, WinAPI)<br>
       ✔ <b>Mobile Development</b> (React Native, Kotlin)<br>
-      ✔ <b>English</b> ~B1
+      ✔ <b>English</b> ~B1 
     </td>
   </tr>
 </table>
@@ -33,9 +33,14 @@
 
 🖼️ **Frontend**
 
-- React, React Native, MobX, Redux, Zustand
-- SPA, SSR
-- Ant UI, Tailwind, scss
+- React, Next.js (App Router, SSR, Cache Components)
+- State: MobX, Redux, Zustand
+- UI: Ant Design, Tailwind, SCSS
+
+📱 **Mobile**
+
+- React Native, native modules in Kotlin (Android)
+- State: MobX, Redux, Zustand
 
 📁 **DevOps, etc**
 
